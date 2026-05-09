@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "folderizer"
+version = "0.1.0"
+description = "CLI tool to organize folder contents into category-named subfolders"
+requires-python = ">=3.10"
+
+[project.scripts]
+folderizer = "folderizer.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "pytest-cov>=4"]
+
+[tool.setuptools.packages.find]
+include = ["folderizer*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
